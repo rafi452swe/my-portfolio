@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Md. Rafiul Islam Akanda | Aspiring Data Analyst</title>
+  <link rel="icon" type="image/png" href="assets/images/mylogo.png">
+  <meta name="description" content="Portfolio of Md. Rafiul Islam Akanda — Software Engineering student and aspiring Data Analyst skilled in Python, SQL, Excel, and Power BI.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (data/code) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icon font / SVG sprite could replace this; using inline SVGs below instead -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard & screen-reader users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+       ============================================================ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+
+      <a href="#top" class="logo" aria-label="Rafiul Islam Akanda — home">
+        <span class="logo-mark" aria-hidden="true">RIA</span>
+        <span class="logo-text">Rafiul</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about" data-js="nav-link">about</a></li>
+          <li><a href="#education" data-js="nav-link">education</a></li>
+          <li><a href="#skills" data-js="nav-link">skills</a></li>
+          <li><a href="#projects" data-js="nav-link">projects</a></li>
+          <li><a href="#roadmap" data-js="nav-link">roadmap</a></li>
+          <li><a href="#contact" data-js="nav-link">contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Resume Download Placeholder -->
+        <a href="assets/resume.pdf" class="btn btn-ghost" download data-js="resume-download">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+          Resume
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav" data-js="nav-toggle">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO — "Query Console" signature element
+         ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <p class="eyebrow">SELECT * FROM students WHERE goal = 'data_analyst';</p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Md. Rafiul Islam Akanda
+          </h1>
+
+          <p class="hero-subtitle">Aspiring Data Analyst <span class="dot-sep" aria-hidden="true">•</span> Python &amp; SQL Learner</p>
+
+          <p class="hero-lede">
+            Software Engineering student turning raw data into readable stories —
+            currently building fluency in Python, SQL, Excel, and Power BI,
+            one dataset at a time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-js="nav-link">View Projects</a>
+            <a href="#contact" class="btn btn-outline" data-js="nav-link">Get In Touch</a>
+          </div>
+
+          <ul class="hero-social" aria-label="Social profiles">
+            <li>
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/md-rafiul-islam-akanda-9376753a9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.25 2.36 4.25 5.43v6.31ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:ulrafi318@gmail.com" aria-label="Send an email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Signature element: mock query console "returning" the hero data -->
+        <div class="hero-visual">
+          <div class="console-window" data-js="theme-console" role="img" aria-label="Terminal showing a database query returning the profile summary of Rafiul Islam Akanda">
+            <div class="console-titlebar">
+              <span class="console-dot dot-red" aria-hidden="true"></span>
+              <span class="console-dot dot-yellow" aria-hidden="true"></span>
+              <span class="console-dot dot-green" aria-hidden="true"></span>
+              <span class="console-filename">profile_query.sql</span>
+            </div>
+            <pre class="console-body"><code><span class="tok-kw">SELECT</span> name, role, location, focus
+<span class="tok-kw">FROM</span> profiles
+<span class="tok-kw">WHERE</span> username = <span class="tok-str">'rafi452swe'</span>;
+
+<span class="tok-comment">-- 1 row returned</span>
+{
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Md. Rafiul Islam Akanda"</span>,
+  <span class="tok-key">"role"</span>: <span class="tok-str">"Aspiring Data Analyst"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Savar, Dhaka, Bangladesh"</span>,
+  <span class="tok-key">"stack"</span>: [<span class="tok-str">"Python"</span>, <span class="tok-str">"SQL"</span>, <span class="tok-str">"Excel"</span>, <span class="tok-str">"Power BI"</span>],
+  <span class="tok-key">"status"</span>: <span class="tok-str">"open_to_internships"</span>
+}</code></pre>
+          </div>
+        </div>
+
+      </div>
+
+      <a class="scroll-cue" href="#about" data-js="nav-link" aria-label="Scroll to About section">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+        scroll
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+         ============================================================ -->
+    <section class="section" id="about" aria-labelledby="about-heading" data-js="reveal">
+      <div class="container about-grid">
+
+        <div class="about-media">
+          <!-- Profile Photo: professional placeholder -->
+          <div class="about-photo-frame">
+            <img
+              src="assets/images/myphoto.jpeg"
+              alt="Professional placeholder photo of Md. Rafiul Islam Akanda"
+              width="480" height="560"
+              loading="lazy">
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow">01 / about</p>
+          <h2 id="about-heading">From code to conclusions</h2>
+
+          <p>
+            I'm currently pursuing a Bachelor of Science in Software Engineering at
+            <strong>Daffodil International University</strong>, and along the way I've
+            found a genuine pull toward data analytics and data science. I spend my time
+            outside class sharpening my skills in Python, SQL, Excel, and data
+            visualization through hands-on projects and steady, deliberate practice.
+          </p>
+          <p>
+            My goal is straightforward: become a strong Data Analyst first, then grow
+            into Data Science — using evidence instead of guesswork to help teams make
+            better decisions and solve real business problems.
+          </p>
+
+          <!-- Quick-fact stat strip; numbers animate via data-js="counter" -->
+          <dl class="stat-strip">
+            <div class="stat">
+              <dt class="sr-only">Current CGPA</dt>
+              <dd><span class="stat-number" data-js="counter" data-target="3.75" data-decimals="2">0.00</span></dd>
+              <p class="stat-label">CGPA / 4.00</p>
+            </div>
+            <div class="stat">
+              <dt class="sr-only">Year of study</dt>
+              <dd><span class="stat-number" data-js="counter" data-target="3">0</span><sup>rd</sup></dd>
+              <p class="stat-label">Year, B.Sc. SWE</p>
+            </div>
+            <div class="stat">
+              <dt class="sr-only">Completed projects</dt>
+              <dd><span class="stat-number" data-js="counter" data-target="7">0</span>+</dd>
+              <p class="stat-label">Projects shipped</p>
+            </div>
+          </dl>
+
+          <!-- Languages -->
+          <div class="languages">
+            <p class="languages-label">Languages</p>
+            <ul class="languages-list">
+              <li><span>Bangla</span><span class="lang-level">Native</span></li>
+              <li><span>English</span><span class="lang-level">Intermediate</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION
+         ============================================================ -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">02 / education</p>
+        <h2 id="education-heading">Education</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-panel">
+              <p class="timeline-period">Ongoing &middot; 3rd Year</p>
+              <h3 class="timeline-title">B.Sc. in Software Engineering</h3>
+              <p class="timeline-org">Daffodil International University</p>
+              <p class="timeline-detail">Current CGPA: <strong>3.75 / 4.00</strong></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+         ============================================================ -->
+    <section class="section" id="skills" aria-labelledby="skills-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">03 / skills</p>
+        <h2 id="skills-heading">Technical Skills</h2>
+        <p class="section-lede">A growing, hands-on toolkit spanning programming, data analytics, and software engineering fundamentals.</p>
+
+        <!-- Filter tabs: JS toggles visibility of .skill-card by data-category -->
+        <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+          <button class="skill-filter is-active" type="button" role="tab" aria-selected="true" data-js="skill-filter" data-category="all">All</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="programming">Programming</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="web">Web</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="data">Data Analytics</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="database">Database</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="software-eng">Software Engineering</button>
+          <button class="skill-filter" type="button" role="tab" aria-selected="false" data-js="skill-filter" data-category="tools">Tools &amp; OS</button>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card" data-category="programming">
+            <h3 class="skill-card-title">Programming</h3>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Java</li>
+              <li class="tag">C</li>
+              <li class="tag">C++</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="web">
+            <h3 class="skill-card-title">Web</h3>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="data">
+            <h3 class="skill-card-title">Data Analytics</h3>
+            <ul class="tag-list">
+              <li class="tag">Excel</li>
+              <li class="tag">SQL</li>
+              <li class="tag">Power BI</li>
+              <li class="tag">Pandas</li>
+              <li class="tag">NumPy</li>
+              <li class="tag">Matplotlib</li>
+              <li class="tag">Data Cleaning</li>
+              <li class="tag">Data Visualization</li>
+              <li class="tag">Data Analysis</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="database">
+            <h3 class="skill-card-title">Database</h3>
+            <ul class="tag-list">
+              <li class="tag">MySQL</li>
+              <li class="tag">DBMS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="software-eng">
+            <h3 class="skill-card-title">Software Engineering</h3>
+            <ul class="tag-list">
+              <li class="tag">OOP</li>
+              <li class="tag">Data Structures &amp; Algorithms</li>
+              <li class="tag">Operating Systems</li>
+              <li class="tag">Software Engineering Principles</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="tools">
+            <h3 class="skill-card-title">Tools &amp; OS</h3>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">VS Code</li>
+              <li class="tag">Windows</li>
+              <li class="tag">Linux</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMPLETED PROJECTS
+         ============================================================ -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">04 / completed_projects</p>
+        <h2 id="projects-heading">Completed Projects</h2>
+        <p class="section-lede">Applied practice across robotics, web development, and systems design.</p>
+
+        <div class="projects-grid">
+
+          <!-- Each project card: replace placeholder repo/demo links and description copy -->
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Automated People Counter Robot</h3>
+            <p class="project-desc">A sensor-driven robotics build that detects and counts people passing a checkpoint in real time.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">C++</li>
+              <li class="tag">Sensors</li>
+              <li class="tag">Embedded Systems</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">FIFA World Cup 2026 Web Application</h3>
+            <p class="project-desc">A fan-facing web app covering fixtures, teams, and tournament information for the 2026 World Cup.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Restaurant Website</h3>
+            <p class="project-desc">A responsive menu-and-reservation front end designed for a local restaurant brand.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Automated Password Generator</h3>
+            <p class="project-desc">A configurable utility that generates strong, random passwords based on user-defined rules.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Python</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Traffic Monitoring System</h3>
+            <p class="project-desc">A monitoring solution that tracks vehicle flow and flags congestion patterns.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Java</li>
+              <li class="tag">DBMS</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Metro Rail Online Ticketing System</h3>
+            <p class="project-desc">An end-to-end ticketing platform for booking and managing metro rail passes online.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Java</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">OOP</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-panel">
+            <span class="status-pill status-done">Completed</span>
+            <h3 class="project-title">Hospitality Management System</h3>
+            <p class="project-desc">A management system to handle bookings, guests, and daily operations for a hospitality business.</p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Java</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">DBMS</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">Code &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LEARNING ROADMAP — styled as an upcoming query pipeline
+         ============================================================ -->
+    <section class="section" id="roadmap" aria-labelledby="roadmap-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">05 / learning_roadmap</p>
+        <h2 id="roadmap-heading">Learning Roadmap</h2>
+        <p class="section-lede">The next batch of projects queued up as I deepen my data analytics practice.</p>
+
+        <ul class="roadmap-list">
+          <li class="roadmap-item glass-panel">
+            <span class="status-pill status-pending">Coming Soon</span>
+            <h3 class="roadmap-title">Sales Data Analysis Dashboard</h3>
+          </li>
+          <li class="roadmap-item glass-panel">
+            <span class="status-pill status-pending">Coming Soon</span>
+            <h3 class="roadmap-title">Customer Churn Analysis</h3>
+          </li>
+          <li class="roadmap-item glass-panel">
+            <span class="status-pill status-pending">Coming Soon</span>
+            <h3 class="roadmap-title">SQL Sales Analysis</h3>
+          </li>
+          <li class="roadmap-item glass-panel">
+            <span class="status-pill status-pending">Coming Soon</span>
+            <h3 class="roadmap-title">Power BI Business Dashboard</h3>
+          </li>
+          <li class="roadmap-item glass-panel">
+            <span class="status-pill status-pending">Coming Soon</span>
+            <h3 class="roadmap-title">COVID-19 Data Analysis</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CERTIFICATE
+         ============================================================ -->
+    <section class="section section-alt" id="certificate" aria-labelledby="certificate-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">06 / certificate</p>
+        <h2 id="certificate-heading">Certificate</h2>
+
+        <div class="certificate-card glass-panel">
+          <div class="certificate-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+          </div>
+          <div class="certificate-body">
+            <h3 class="certificate-title">Object-Oriented Programming (OOPs) in Java</h3>
+            <p class="certificate-meta">Issued by <strong>Simplilearn SkillUp</strong> &middot; 17 April 2026</p>
+          </div>
+          <a href="#" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">View Credential</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE
+         ============================================================ -->
+    <section class="section" id="experience" aria-labelledby="experience-heading" data-js="reveal">
+      <div class="container">
+        <p class="eyebrow">07 / experience</p>
+        <h2 id="experience-heading">Experience</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-panel">
+              <p class="timeline-period">Ongoing</p>
+              <h3 class="timeline-title">Academic Projects &amp; Self Learning</h3>
+              <p class="timeline-detail">
+                Building practical experience through university coursework and independent
+                study in data analytics, software engineering, and applied programming.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+   
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section class="section" id="contact" aria-labelledby="contact-heading" data-js="reveal">
+      <div class="container contact-grid">
+
+        <div class="contact-intro">
+          <p class="eyebrow">09 / contact</p>
+          <h2 id="contact-heading">Let's work together</h2>
+          <p>
+            Open to Data Analyst and Software Engineering internships. Reach out directly
+            or send a message using the form — I try to reply within a day or two.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+              <a href="mailto:ulrafi318@gmail.com">ulrafi318@gmail.com</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
+              <a href="tel:+8801910502769">+880 1910 502769</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Savar, Dhaka, Bangladesh</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form glass-panel" id="contact-form" data-js="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-status" role="status" aria-live="polite" data-js="form-status"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+    © 2026 Md. Rafiul Islam Akanda
+    <br>
+    <span class="footer-subtitle">
+        Aspiring Data Analyst | Software Engineering Student
+    </span>
+</p>
+
+      <ul class="footer-social" aria-label="Social profiles">
+        <li><a href="https://github.com/rafi452swe" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/md-rafiul-islam-akanda-9376753a9" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:ulrafi318@gmail.com">Email</a></li>
+      </ul>
+
+      <button class="back-to-top" type="button" aria-label="Back to top" data-js="back-to-top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
